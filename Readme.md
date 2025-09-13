@@ -27,7 +27,7 @@ This API allows CRUD operations on employee records, department-wise queries, an
 
 ## ⚡ Installation
 
-1. **Clone the repository**
+1. Clone the Repo
 
 ```bash
 git clone <repository-url>
