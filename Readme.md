@@ -27,9 +27,9 @@ This API allows CRUD operations on employee records, department-wise queries, an
 
 ## ⚡ Installation
 
+```bash
 1. Clone the Repo
 
-```bash
 git clone <repository-url>
 cd <repository-folder>
 
@@ -55,26 +55,27 @@ EX_USER_PASSWORD=<your password>
 
 uvicorn main:app --reload
 
+```
 
-🔑 API Endpoints
+# 🔑 API Endpoints
 
-Authentication
+**Authentication**
 	•	POST /token – Generate JWT token by providing username & password.
 
-Employee CRUD
+**Employee CRUD**
 	•	POST /employees – Create a new employee (JWT required)
 	•	GET /employees/{employee_id} – Get employee by ID
 	•	PUT /employees/{employee_id} – Update employee fields except skills (JWT required)
 	•	PUT /employees/{employee_id}/{skill} – Add a skill to an employee
 	•	DELETE /employees/{employee_id} – Delete an employee (JWT required)
 
-Queries & Analytics
+**Queries & Analytics**
 	•	GET /employees/department/{dpt_name} – Get employees of a department sorted by joining date
 	•	GET /employee/avg-salary – Get average salary per department
 	•	GET /employees/search/{skill} – Search employees based on a skill
 
 
-⚠️ Notes
+# ⚠️ Notes
 	•	All sensitive credentials are stored in .env and never pushed to Git.
 	•	The application uses MongoDB ObjectIds, which are converted to strings in API responses.
 	•	JWT tokens expire in 45 minutes by default.
