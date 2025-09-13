@@ -4,8 +4,6 @@ __pycache__/
 
 # Virtual environment
 venv/
-env/
-ENV/
 
 # Environment variables
 .env
